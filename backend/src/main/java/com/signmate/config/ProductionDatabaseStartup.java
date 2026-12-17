@@ -66,6 +66,10 @@ public class ProductionDatabaseStartup extends OncePerRequestFilter {
         });
     }
 
+    public boolean isMigrationComplete() {
+        return migrationComplete.get();
+    }
+
     @Override
     protected void doFilterInternal(
             HttpServletRequest request,
